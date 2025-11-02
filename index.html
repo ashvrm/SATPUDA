@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satpuda Bottles | Stay Hydrated Naturally</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Satpuda</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <li class="cart-wrapper">
+          <button id="cartBtn" class="cart-btn">
+            🛒 Cart (<span id="cartCount">0</span>)
+          </button>
+
+          <!-- 🧺 CART PREVIEW DROPDOWN -->
+          <div id="cartPreview" class="cart-preview">
+            <ul id="previewItems"></ul>
+            <p class="preview-total">Total: $<span id="previewTotal">0</span></p>
+            <button id="viewCartBtn" class="btn small-btn">View Cart</button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🏠 HOME SECTION -->
+  <section id="home" class="hero">
+    <h1>Stay Hydrated with Satpuda</h1>
+    <p>Eco-friendly, reusable, and made with love for nature.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- 🧴 PRODUCTS -->
+  <section id="products" class="products">
+    <h2>Our Bottles</h2>
+    <div class="product-grid">
+      <div class="product-card" data-name="EcoSteel Bottle" data-price="25">
+        <img src="https://via.placeholder.com/200" alt="EcoSteel Bottle" />
+        <h3>EcoSteel Bottle</h3>
+        <p>$25.00</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="HydraGlass" data-price="30">
+        <img src="https://via.placeholder.com/200" alt="HydraGlass" />
+        <h3>HydraGlass</h3>
+        <p>$30.00</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="BambooSip" data-price="20">
+        <img src="https://via.placeholder.com/200" alt="BambooSip" />
+        <h3>BambooSip</h3>
+        <p>$20.00</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌱 ABOUT -->
+  <section id="about" class="about">
+    <h2>About Satpuda</h2>
+    <p>
+      At Satpuda, we believe hydration should never harm the planet.  
+      Our bottles are made from sustainable materials, designed to last,  
+      and crafted with love in India.
+    </p>
+  </section>
+
+  <!-- ✉️ CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Satpuda Bottles | Designed with 💧 by You</p>
+  </footer>
+
+  <!-- 🛒 CART MODAL -->
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <p class="cart-total">Total: $<span id="cartTotal">0</span></p>
+      <button id="closeCart" class="btn close-btn">Close</button>
+      <button id="checkoutBtn" class="btn checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
